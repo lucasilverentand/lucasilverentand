@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:23:13.689Z",
+  "generated_at": "2026-12-13T15:24:31.162Z",
   "count": 30,
   "projects": [
     {
@@ -46,13 +46,40 @@
       "topics": [],
       "license": "MIT",
       "created_at": "2026-11-04T17:09:38Z",
-      "updated_at": "2026-12-12T15:45:19Z",
+      "updated_at": "2026-12-13T15:13:04Z",
       "source": "github",
       "tags": {
         "type": [],
         "framework": [],
         "language": [
           "rust"
+        ]
+      }
+    },
+    {
+      "name": "claudeline",
+      "description": "Customizable status line for Claude Code with themes, git, cost tracking, and usage monitoring",
+      "owner": "lucasilverentand",
+      "url": "https://github.com/lucasilverentand/claudeline",
+      "homepage": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "topics": [
+        "ai",
+        "claude",
+        "tool"
+      ],
+      "license": "MIT",
+      "created_at": "2026-02-01T01:25:48Z",
+      "updated_at": "2026-12-12T18:44:55Z",
+      "source": "github",
+      "tags": {
+        "type": [
+          "plugin"
+        ],
+        "framework": [],
+        "language": [
+          "typescript"
         ]
       }
     },
@@ -67,7 +94,7 @@
       "topics": [],
       "license": null,
       "created_at": "2020-11-03T13:48:13Z",
-      "updated_at": "2026-12-11T18:03:26Z",
+      "updated_at": "2026-12-12T16:50:22Z",
       "source": "github",
       "tags": {
         "type": [],
@@ -171,33 +198,6 @@
         "framework": [],
         "language": [
           "javascript"
-        ]
-      }
-    },
-    {
-      "name": "claudeline",
-      "description": "Customizable status line for Claude Code with themes, git, cost tracking, and usage monitoring",
-      "owner": "lucasilverentand",
-      "url": "https://github.com/lucasilverentand/claudeline",
-      "homepage": null,
-      "language": "TypeScript",
-      "stars": 1,
-      "topics": [
-        "ai",
-        "claude",
-        "tool"
-      ],
-      "license": "MIT",
-      "created_at": "2026-02-01T01:25:48Z",
-      "updated_at": "2026-12-05T11:50:08Z",
-      "source": "github",
-      "tags": {
-        "type": [
-          "plugin"
-        ],
-        "framework": [],
-        "language": [
-          "typescript"
         ]
       }
     },
