@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:59:03.278Z",
+  "generated_at": "2026-12-18T07:40:47.227Z",
   "count": 30,
   "projects": [
     {
@@ -50,13 +50,34 @@
       ],
       "license": "MIT",
       "created_at": "2026-11-04T17:09:38Z",
-      "updated_at": "2026-12-17T07:09:23Z",
+      "updated_at": "2026-12-18T03:01:03Z",
       "source": "github",
       "tags": {
         "type": [],
         "framework": [],
         "language": [
           "rust"
+        ]
+      }
+    },
+    {
+      "name": "BBC",
+      "description": "Blue Bubble Club — a local iMessage transport for macOS, with a Swift client and native actions.",
+      "owner": "lucasilverentand",
+      "url": "https://github.com/lucasilverentand/BBC",
+      "homepage": null,
+      "language": "Swift",
+      "stars": 0,
+      "topics": [],
+      "license": "MIT",
+      "created_at": "2026-10-29T09:25:36Z",
+      "updated_at": "2026-12-17T22:15:33Z",
+      "source": "github",
+      "tags": {
+        "type": [],
+        "framework": [],
+        "language": [
+          "swift"
         ]
       }
     },
@@ -71,7 +92,7 @@
       "topics": [],
       "license": "NOASSERTION",
       "created_at": "2026-07-23T10:28:00Z",
-      "updated_at": "2026-12-17T04:43:14Z",
+      "updated_at": "2026-12-17T13:19:59Z",
       "source": "github",
       "tags": {
         "type": [],
@@ -79,6 +100,25 @@
         "language": [
           "python"
         ]
+      }
+    },
+    {
+      "name": "lucasilverentand",
+      "description": "GitHub profile README",
+      "owner": "lucasilverentand",
+      "url": "https://github.com/lucasilverentand/lucasilverentand",
+      "homepage": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "license": null,
+      "created_at": "2020-11-03T13:48:13Z",
+      "updated_at": "2026-12-17T08:21:40Z",
+      "source": "github",
+      "tags": {
+        "type": [],
+        "framework": [],
+        "language": []
       }
     },
     {
@@ -99,27 +139,6 @@
         "framework": [],
         "language": [
           "javascript"
-        ]
-      }
-    },
-    {
-      "name": "BBC",
-      "description": "Blue Bubble Club — a local iMessage transport for macOS, with a Swift client and native actions.",
-      "owner": "lucasilverentand",
-      "url": "https://github.com/lucasilverentand/BBC",
-      "homepage": null,
-      "language": "Swift",
-      "stars": 0,
-      "topics": [],
-      "license": "MIT",
-      "created_at": "2026-10-29T09:25:36Z",
-      "updated_at": "2026-12-17T01:02:23Z",
-      "source": "github",
-      "tags": {
-        "type": [],
-        "framework": [],
-        "language": [
-          "swift"
         ]
       }
     },
@@ -148,25 +167,6 @@
         "language": [
           "go"
         ]
-      }
-    },
-    {
-      "name": "lucasilverentand",
-      "description": "GitHub profile README",
-      "owner": "lucasilverentand",
-      "url": "https://github.com/lucasilverentand/lucasilverentand",
-      "homepage": null,
-      "language": null,
-      "stars": 0,
-      "topics": [],
-      "license": null,
-      "created_at": "2020-11-03T13:48:13Z",
-      "updated_at": "2026-12-16T13:25:36Z",
-      "source": "github",
-      "tags": {
-        "type": [],
-        "framework": [],
-        "language": []
       }
     },
     {
