@@ -61,7 +61,6 @@
 
 | Project | Description |
 | --- | --- |
-| [**canaveral**](https://github.com/seventwo-studio/canaveral) | Links the machines you own into one system that runs permanent and ephemeral compute |
 | [**actions**](https://github.com/seventwo-studio/actions) | Reusable GitHub Actions for PR quality, repository configuration audits, and safe branch maintenance. |
 | [**runner**](https://github.com/seventwo-studio/runner) | Self-hosted GitHub Actions runner image with Playwright, Docker, Bun, and Maestro |
 | [**homebrew-tap**](https://github.com/seventwo-studio/homebrew-tap) | Homebrew tap for seventwo-studio apps |
